@@ -4,10 +4,10 @@
 
 ## Methods
 
-public TouchScreen()
+_public TouchScreen()_
 
-public getTouch():Coordinate
+_public getTouch():Coordinate_
     Returns a Coordinate object that matches to the coordinate of a touch.
 
-public isTouched():boolean
+_public isTouched():boolean_
     Returns true if the screen detects a touch. False if no.
