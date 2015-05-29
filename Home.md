@@ -1,1 +1,0 @@
-Each java class will have its own page, as will each major Arduino function.
